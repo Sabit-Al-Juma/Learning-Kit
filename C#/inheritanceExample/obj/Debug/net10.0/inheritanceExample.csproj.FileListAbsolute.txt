@@ -1,0 +1,14 @@
+F:\C-SHARP\inheritanceExample\bin\Debug\net10.0\inheritanceExample.exe
+F:\C-SHARP\inheritanceExample\bin\Debug\net10.0\inheritanceExample.deps.json
+F:\C-SHARP\inheritanceExample\bin\Debug\net10.0\inheritanceExample.runtimeconfig.json
+F:\C-SHARP\inheritanceExample\bin\Debug\net10.0\inheritanceExample.dll
+F:\C-SHARP\inheritanceExample\bin\Debug\net10.0\inheritanceExample.pdb
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.AssemblyInfoInputs.cache
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.AssemblyInfo.cs
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.csproj.CoreCompileInputs.cache
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.dll
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\refint\inheritanceExample.dll
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.pdb
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\inheritanceExample.genruntimeconfig.cache
+F:\C-SHARP\inheritanceExample\obj\Debug\net10.0\ref\inheritanceExample.dll

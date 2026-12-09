@@ -1,0 +1,17 @@
+F:\C-SHARP\Final_Lab 1\bin\Debug\net10.0-windows\Final_Lab 1.exe
+F:\C-SHARP\Final_Lab 1\bin\Debug\net10.0-windows\Final_Lab 1.deps.json
+F:\C-SHARP\Final_Lab 1\bin\Debug\net10.0-windows\Final_Lab 1.runtimeconfig.json
+F:\C-SHARP\Final_Lab 1\bin\Debug\net10.0-windows\Final_Lab 1.dll
+F:\C-SHARP\Final_Lab 1\bin\Debug\net10.0-windows\Final_Lab 1.pdb
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.csproj.GenerateResource.cache
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.AssemblyInfoInputs.cache
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.AssemblyInfo.cs
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.csproj.CoreCompileInputs.cache
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.dll
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\refint\Final_Lab 1.dll
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.pdb
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab 1.genruntimeconfig.cache
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\ref\Final_Lab 1.dll
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab_1.welcome.resources
+F:\C-SHARP\Final_Lab 1\obj\Debug\net10.0-windows\Final_Lab_1.Properties.Resources.resources

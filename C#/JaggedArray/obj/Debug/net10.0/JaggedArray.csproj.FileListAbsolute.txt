@@ -1,0 +1,14 @@
+F:\C-SHARP\JaggedArray\bin\Debug\net10.0\JaggedArray.exe
+F:\C-SHARP\JaggedArray\bin\Debug\net10.0\JaggedArray.deps.json
+F:\C-SHARP\JaggedArray\bin\Debug\net10.0\JaggedArray.runtimeconfig.json
+F:\C-SHARP\JaggedArray\bin\Debug\net10.0\JaggedArray.dll
+F:\C-SHARP\JaggedArray\bin\Debug\net10.0\JaggedArray.pdb
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.AssemblyInfoInputs.cache
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.AssemblyInfo.cs
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.csproj.CoreCompileInputs.cache
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.dll
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\refint\JaggedArray.dll
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.pdb
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\JaggedArray.genruntimeconfig.cache
+F:\C-SHARP\JaggedArray\obj\Debug\net10.0\ref\JaggedArray.dll

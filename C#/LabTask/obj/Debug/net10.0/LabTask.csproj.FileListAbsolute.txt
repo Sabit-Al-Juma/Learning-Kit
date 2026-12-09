@@ -1,0 +1,14 @@
+F:\C-SHARP\LabTask\bin\Debug\net10.0\LabTask.exe
+F:\C-SHARP\LabTask\bin\Debug\net10.0\LabTask.deps.json
+F:\C-SHARP\LabTask\bin\Debug\net10.0\LabTask.runtimeconfig.json
+F:\C-SHARP\LabTask\bin\Debug\net10.0\LabTask.dll
+F:\C-SHARP\LabTask\bin\Debug\net10.0\LabTask.pdb
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.AssemblyInfoInputs.cache
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.AssemblyInfo.cs
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.csproj.CoreCompileInputs.cache
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.dll
+F:\C-SHARP\LabTask\obj\Debug\net10.0\refint\LabTask.dll
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.pdb
+F:\C-SHARP\LabTask\obj\Debug\net10.0\LabTask.genruntimeconfig.cache
+F:\C-SHARP\LabTask\obj\Debug\net10.0\ref\LabTask.dll

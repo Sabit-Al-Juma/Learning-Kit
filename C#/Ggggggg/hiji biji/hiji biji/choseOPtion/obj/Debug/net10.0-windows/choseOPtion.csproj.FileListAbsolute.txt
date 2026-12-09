@@ -1,0 +1,65 @@
+F:\C-SHARP\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.exe
+F:\C-SHARP\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.deps.json
+F:\C-SHARP\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.runtimeconfig.json
+F:\C-SHARP\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.dll
+F:\C-SHARP\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.pdb
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AdminLogin.resources
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.choseOp.resources
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.csproj.GenerateResource.cache
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AssemblyInfoInputs.cache
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AssemblyInfo.cs
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.csproj.CoreCompileInputs.cache
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.dll
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\refint\choseOPtion.dll
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.pdb
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.genruntimeconfig.cache
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\ref\choseOPtion.dll
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianRegister.resources
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianForm.resources
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianRegisterForm.resources
+F:\C-SHARP\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.ProblemForm.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AdminLogin.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.choseOp.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.ClientForm.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianForm.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianRegister.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianRegisterForm.resources
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.csproj.GenerateResource.cache
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AssemblyInfoInputs.cache
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AssemblyInfo.cs
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.csproj.CoreCompileInputs.cache
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.dll
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\refint\choseOPtion.dll
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.pdb
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.exe
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.deps.json
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.runtimeconfig.json
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.dll
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.pdb
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.genruntimeconfig.cache
+D:\Sabbir Fucker\Sabbir Fucker\choseOPtion\obj\Debug\net10.0-windows\ref\choseOPtion.dll
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.exe
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.deps.json
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.runtimeconfig.json
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.dll
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\bin\Debug\net10.0-windows\choseOPtion.pdb
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AdminLogin.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.choseOp.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.ClientForm.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.Properties.Resources.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.SupportForm.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianForm.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianRegister.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.TechnicianRegisterForm.resources
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.csproj.GenerateResource.cache
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AssemblyInfoInputs.cache
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.AssemblyInfo.cs
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.csproj.CoreCompileInputs.cache
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.dll
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\refint\choseOPtion.dll
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.pdb
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\choseOPtion.genruntimeconfig.cache
+F:\C-SHARP\Ggggggg\hiji biji\hiji biji\choseOPtion\obj\Debug\net10.0-windows\ref\choseOPtion.dll

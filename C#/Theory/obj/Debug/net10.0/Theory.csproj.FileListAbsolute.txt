@@ -1,0 +1,14 @@
+F:\C-SHARP\Theory\bin\Debug\net10.0\Theory.exe
+F:\C-SHARP\Theory\bin\Debug\net10.0\Theory.deps.json
+F:\C-SHARP\Theory\bin\Debug\net10.0\Theory.runtimeconfig.json
+F:\C-SHARP\Theory\bin\Debug\net10.0\Theory.dll
+F:\C-SHARP\Theory\bin\Debug\net10.0\Theory.pdb
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.AssemblyInfoInputs.cache
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.AssemblyInfo.cs
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.csproj.CoreCompileInputs.cache
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.dll
+F:\C-SHARP\Theory\obj\Debug\net10.0\refint\Theory.dll
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.pdb
+F:\C-SHARP\Theory\obj\Debug\net10.0\Theory.genruntimeconfig.cache
+F:\C-SHARP\Theory\obj\Debug\net10.0\ref\Theory.dll

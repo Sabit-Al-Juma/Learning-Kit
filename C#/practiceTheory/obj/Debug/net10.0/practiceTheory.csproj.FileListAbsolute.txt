@@ -1,0 +1,14 @@
+F:\C-SHARP\practiceTheory\bin\Debug\net10.0\practiceTheory.exe
+F:\C-SHARP\practiceTheory\bin\Debug\net10.0\practiceTheory.deps.json
+F:\C-SHARP\practiceTheory\bin\Debug\net10.0\practiceTheory.runtimeconfig.json
+F:\C-SHARP\practiceTheory\bin\Debug\net10.0\practiceTheory.dll
+F:\C-SHARP\practiceTheory\bin\Debug\net10.0\practiceTheory.pdb
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.AssemblyInfoInputs.cache
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.AssemblyInfo.cs
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.csproj.CoreCompileInputs.cache
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.dll
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\refint\practiceTheory.dll
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.pdb
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\practiceTheory.genruntimeconfig.cache
+F:\C-SHARP\practiceTheory\obj\Debug\net10.0\ref\practiceTheory.dll

@@ -1,0 +1,14 @@
+F:\C-SHARP\Abstract\bin\Debug\net10.0\Abstract.exe
+F:\C-SHARP\Abstract\bin\Debug\net10.0\Abstract.deps.json
+F:\C-SHARP\Abstract\bin\Debug\net10.0\Abstract.runtimeconfig.json
+F:\C-SHARP\Abstract\bin\Debug\net10.0\Abstract.dll
+F:\C-SHARP\Abstract\bin\Debug\net10.0\Abstract.pdb
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.AssemblyInfoInputs.cache
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.AssemblyInfo.cs
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.csproj.CoreCompileInputs.cache
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.dll
+F:\C-SHARP\Abstract\obj\Debug\net10.0\refint\Abstract.dll
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.pdb
+F:\C-SHARP\Abstract\obj\Debug\net10.0\Abstract.genruntimeconfig.cache
+F:\C-SHARP\Abstract\obj\Debug\net10.0\ref\Abstract.dll

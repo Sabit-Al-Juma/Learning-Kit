@@ -1,0 +1,14 @@
+F:\C-SHARP\SetGet\bin\Debug\net10.0\SetGet.exe
+F:\C-SHARP\SetGet\bin\Debug\net10.0\SetGet.deps.json
+F:\C-SHARP\SetGet\bin\Debug\net10.0\SetGet.runtimeconfig.json
+F:\C-SHARP\SetGet\bin\Debug\net10.0\SetGet.dll
+F:\C-SHARP\SetGet\bin\Debug\net10.0\SetGet.pdb
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.AssemblyInfoInputs.cache
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.AssemblyInfo.cs
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.csproj.CoreCompileInputs.cache
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.dll
+F:\C-SHARP\SetGet\obj\Debug\net10.0\refint\SetGet.dll
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.pdb
+F:\C-SHARP\SetGet\obj\Debug\net10.0\SetGet.genruntimeconfig.cache
+F:\C-SHARP\SetGet\obj\Debug\net10.0\ref\SetGet.dll

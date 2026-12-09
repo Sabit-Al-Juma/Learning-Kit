@@ -1,0 +1,14 @@
+F:\C-SHARP\Enum\bin\Debug\net10.0\Enum.exe
+F:\C-SHARP\Enum\bin\Debug\net10.0\Enum.deps.json
+F:\C-SHARP\Enum\bin\Debug\net10.0\Enum.runtimeconfig.json
+F:\C-SHARP\Enum\bin\Debug\net10.0\Enum.dll
+F:\C-SHARP\Enum\bin\Debug\net10.0\Enum.pdb
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.AssemblyInfoInputs.cache
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.AssemblyInfo.cs
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.csproj.CoreCompileInputs.cache
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.dll
+F:\C-SHARP\Enum\obj\Debug\net10.0\refint\Enum.dll
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.pdb
+F:\C-SHARP\Enum\obj\Debug\net10.0\Enum.genruntimeconfig.cache
+F:\C-SHARP\Enum\obj\Debug\net10.0\ref\Enum.dll

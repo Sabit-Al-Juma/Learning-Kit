@@ -1,0 +1,14 @@
+F:\C-SHARP\1D Array\bin\Debug\net10.0\1D Array.exe
+F:\C-SHARP\1D Array\bin\Debug\net10.0\1D Array.deps.json
+F:\C-SHARP\1D Array\bin\Debug\net10.0\1D Array.runtimeconfig.json
+F:\C-SHARP\1D Array\bin\Debug\net10.0\1D Array.dll
+F:\C-SHARP\1D Array\bin\Debug\net10.0\1D Array.pdb
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.GeneratedMSBuildEditorConfig.editorconfig
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.AssemblyInfoInputs.cache
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.AssemblyInfo.cs
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.csproj.CoreCompileInputs.cache
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.dll
+F:\C-SHARP\1D Array\obj\Debug\net10.0\refint\1D Array.dll
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.pdb
+F:\C-SHARP\1D Array\obj\Debug\net10.0\1D Array.genruntimeconfig.cache
+F:\C-SHARP\1D Array\obj\Debug\net10.0\ref\1D Array.dll
