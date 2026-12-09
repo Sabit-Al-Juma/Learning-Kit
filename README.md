@@ -1,1 +1,1 @@
-Here i have shared my learning practices kit.
+Here i have shared my learning experiment and academic practices kit.
